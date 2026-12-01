@@ -4,6 +4,54 @@ English | [한국어](README_KO.md)
 
 ![README views](https://visitor-badge.laobi.icu/badge?page_id=flynbird-cyber.Restore&left_text=README%20views) [![Git clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fflynbird-cyber%2FRestore%2Fmain%2F.github%2Ftraffic%2Fclones.json&query=%24.message&label=Git%20clones&color=blue)](https://github.com/flynbird-cyber/Restore/blob/main/.github/traffic/clones.json)
 
+## Upcoming Release Notice: VISUAL FINISHER for ComfyUI
+
+Thank you very much for your interest in this project and for utilizing the current restoration extension.
+
+Development of the free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is progressing smoothly. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**, while a separate **Enterprise & Research architecture** with a design target of up to **20 billion indexed images** is also being designed for institutional and studio workflows.
+
+As an independent solo researcher designing and implementing every stage myself, I have needed additional time for repeated image generation tests and final stability verification. However, the current build has already reached a solid level of completeness and quality.
+
+* **Current Verification Build:** `v1.6.7`
+
+The Standard Edition will be released as soon as final verification is complete.
+
+### Standard Release & Enterprise Architecture
+* **High-Capacity Gallery Restoration (Standard Edition):** Restore up to **20,000 saved images** into the gallery in one click via direct local output folder scanning, supporting smooth browsing during extended continuous generation sessions.
+* **Intuitive Post-Processing & Visual Inspection:** Provides one-click post-processing for a selected image, before-and-after comparison, and zoom inspection directly within your workflow.
+* **Seamless State Preservation:** Retains your last viewed page and selected image when returning to the **Image Gallery** tab in Visual Finisher.
+* **Enterprise & Research Architecture (Design Stage):** A separate architecture for institutional and studio deployments, with a design target of up to **20 billion indexed images**. The proposed design uses server-side indexing, point-in-time snapshots, and composite-cursor pagination.
+
+### Release Schedule & Repository Guidance
+* **Availability & Download Location:** Once final verification is complete, this README will link to the dedicated **VISUAL FINISHER** repository, where you will find the download and installation instructions for the Standard Edition.
+* **Developer & Community Updates:** [u/FOR_000 on Reddit](https://www.reddit.com/user/FOR_000/)
+* **Enterprise, Research & Consulting Inquiries:** For inquiries regarding the proposed 20-billion-scale Enterprise/Research architecture or technical consulting, please contact `for999dev@gmail.com`.
+
+I sincerely appreciate your patience and support. The release announcement and download link will be updated directly in this README—please check this page for the latest updates.
+
+### Development Preview
+
+[![Visual Finisher panel with an image preview, thumbnails, and post-processing controls](.github/media/visual-finisher/panel.webp)](.github/media/visual-finisher/panel.webp)
+
+*Visual Finisher panel captured in an earlier development build (`v1.6.1`).*
+
+[**Watch the ComfyUI canvas demo (22 seconds, MP4)**](.github/media/visual-finisher/canvas-demo.mp4)
+
+<details>
+<summary>More screenshots from ComfyUI testing</summary>
+
+![ComfyUI canvas showing an image, Restore controls, and generation progress](.github/media/visual-finisher/canvas-generation.webp)
+
+*Image generation and progress on the ComfyUI canvas.*
+
+![Base generation preview, ADetailer face preview, and saved output on the ComfyUI canvas](.github/media/visual-finisher/base-and-detail-preview.webp)
+
+*Base generation and ADetailer previews alongside the saved output.*
+
+</details>
+
+---
+
 **I need stars to develop better extensions. Please give this repository a star.**
 
 If you give it a star, the god of restoration will protect your system. On the other hand, if you don't, your system may be less likely to be restored.
