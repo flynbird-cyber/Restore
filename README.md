@@ -37,7 +37,9 @@ I sincerely appreciate your patience and support. The release announcement and d
 
 *Visual Finisher panel captured in an earlier development build (`v1.6.1`).*
 
-[**Watch the ComfyUI canvas demo (22 seconds, MP4)**](.github/media/visual-finisher/canvas-demo.mp4)
+**Watch the ComfyUI canvas demo (22 seconds, MP4)**
+
+https://github.com/user-attachments/assets/2d90d856-0012-4a75-8d15-e30916362147
 
 <details>
 <summary>More screenshots from ComfyUI testing</summary>

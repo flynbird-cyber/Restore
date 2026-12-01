@@ -37,7 +37,9 @@
 
 *이전 개발 빌드(`v1.6.1`)에서 촬영한 Visual Finisher 패널입니다.*
 
-[**ComfyUI 캔버스 시연 영상 보기(22초, MP4)**](.github/media/visual-finisher/canvas-demo.mp4)
+**ComfyUI 캔버스 시연 영상 보기(22초, MP4)**
+
+https://github.com/user-attachments/assets/2d90d856-0012-4a75-8d15-e30916362147
 
 <details>
 <summary>ComfyUI 테스트 스크린샷 더 보기</summary>
