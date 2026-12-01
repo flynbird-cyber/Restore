@@ -105,6 +105,7 @@ Restore loads saved PNG images and their embedded generation information directl
 4. Set the number of images to restore under **Last N images**.
    - Range: 1–2,000
    - Default: 1,000
+   - Restore first selects up to N of the most recently modified PNG files. It skips files without embedded generation parameters, so the restored count can be lower than N.
 5. Click **Restore PNGs to txt2img gallery**.
 6. Select an image in the restored gallery and continue processing.
 
