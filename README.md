@@ -2,6 +2,8 @@
 
 English | [한국어](README_KO.md)
 
+Your **star** gives me the energy to build even better extensions.
+
 ![README views](https://visitor-badge.laobi.icu/badge?page_id=flynbird-cyber.Restore&left_text=README%20views) [![Git clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fflynbird-cyber%2FRestore%2Fmain%2F.github%2Ftraffic%2Fclones.json&query=%24.message&label=Git%20clones&color=blue)](https://github.com/flynbird-cyber/Restore/blob/main/.github/traffic/clones.json)
 
 ## Upcoming Release Notice: VISUAL FINISHER for ComfyUI
@@ -52,21 +54,15 @@ I sincerely appreciate your patience and support. The release announcement and d
 
 ---
 
-**I need stars to develop better extensions. Please give this repository a star.**
-
-If you give it a star, the god of restoration will protect your system. On the other hand, if you don't, your system may be less likely to be restored.
-
-Of course, I'm joking. Don't forget to give this repository a star.
-
-**Watch the demonstration video below.**
-
----
-
 A txt2img gallery restoration extension for AUTOMATIC1111 Stable Diffusion WebUI.
 
 ## Demo
 
 Restore 100 saved PNG images, select an image, and continue processing with Hires. fix and ADetailer.
+
+Legend says that if you click the Star button, the God of Restoration will bless your workflow and keep your gallery safe. (Of course, that's just a joke!)
+
+Check out the Restore demo below.
 
 https://github.com/user-attachments/assets/8f29bc15-23d5-4b40-ad38-addeec152114
 
