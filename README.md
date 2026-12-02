@@ -6,16 +6,16 @@ Your **star** gives me the energy to build even better extensions.
 
 ![README views](https://visitor-badge.laobi.icu/badge?page_id=flynbird-cyber.Restore&left_text=README%20views) [![Git clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fflynbird-cyber%2FRestore%2Fmain%2F.github%2Ftraffic%2Fclones.json&query=%24.message&label=Git%20clones&color=blue)](https://github.com/flynbird-cyber/Restore/blob/main/.github/traffic/clones.json)
 
-## Release Notice: VISUAL FINISHER for ComfyUI
+## Now Available: VISUAL FINISHER for ComfyUI v2.05
 
 Thank you very much for your interest in this project and for utilizing the current restoration extension.
 
-The free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is complete, and the release files are now being uploaded. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**.
+The free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, has been released and is now available for download. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**.
 
 In addition to gallery restoration and post-processing, the Standard Edition now lets you generate images directly from the Visual Finisher panel: single runs, or batches with **Batch Count** and **Batch Size**, using the extensions connected to your workflow. Building this feature took additional time, and I sincerely appreciate your patience and understanding.
 
-* **Scheduled opening:** December 3, 2026, 23:00 – December 4, 03:00 KST (December 3, 14:00 – 18:00 UTC / 6:00 – 10:00 AM PST)
-* **Download:** Only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher)
+* **Released:** December 3, 2026 (KST) — v2.05 Standard Edition
+* **Download:** Only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher) · [v2.05 release and installer ZIP](https://github.com/flynbird-cyber/Visual-Finisher/releases/tag/v2.05)
 
 ### Standard Edition (Free and Open Source)
 * **High-Capacity Gallery Restoration:** Restore up to **20,000 saved images** into the gallery in one click via direct local output folder scanning, supporting smooth browsing during extended continuous generation sessions.
@@ -26,14 +26,14 @@ In addition to gallery restoration and post-processing, the Standard Edition now
 ### Enterprise & Research Edition (Design Stage)
 A separate edition for organizations that manage large image collections. It is not a scaled-up Standard Edition: it is a separate architecture, designed from the ground up for finding and reviewing the results you need across very large image archives. The design target is to manage records for up to **20 billion images**. It is not included in the Standard Edition. For deployment and technical consulting inquiries, contact `for999dev@gmail.com`.
 
-### Release Schedule & Repository Guidance
-* **Availability & Download Location** — The Standard Edition will be available only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher). Installation instructions will be available there at release.
+### Download & Repository Guidance
+* **Availability & Download Location** — The Standard Edition is available only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher). Installation instructions are in that repository's README.
 * **Developer & Community Updates:** [u/FOR_000 on Reddit](https://www.reddit.com/user/FOR_000/)
 * **Enterprise, Research & Consulting Inquiries** — For deployment and technical consulting inquiries, contact `for999dev@gmail.com`.
 
-I sincerely appreciate your patience and support. The release announcement and download link will be updated directly in this README—please check this page for the latest updates.
+Thank you for your patience and support. Further updates will be posted in the Visual Finisher repository and in this README.
 
-### Release Build Preview (v2.05)
+### Release Build (v2.05)
 
 ![Visual Finisher panel with 385 restored images, batch generation settings, and post-processing controls](https://github.com/user-attachments/assets/46ca25fd-eb2c-4288-9eee-a839a54fa015)
 
