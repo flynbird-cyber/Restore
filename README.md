@@ -12,14 +12,19 @@ Thank you very much for your interest in this project and for utilizing the curr
 
 The free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is complete, and the release files are now being uploaded. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**.
 
+In addition to gallery restoration and post-processing, the Standard Edition now lets you generate images directly from the Visual Finisher panel: single runs, or batches with **Batch Count** and **Batch Size**, using the extensions connected to your workflow. Building this feature took additional time, and I sincerely appreciate your patience and understanding.
+
 * **Scheduled opening:** December 3, 2026, 23:00 – December 4, 03:00 KST (December 3, 14:00 – 18:00 UTC / 6:00 – 10:00 AM PST)
 * **Download:** Only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher)
 
-### Standard Edition and Enterprise & Research Edition
-* **High-Capacity Gallery Restoration (Standard Edition):** Restore up to **20,000 saved images** into the gallery in one click via direct local output folder scanning, supporting smooth browsing during extended continuous generation sessions.
+### Standard Edition (Free and Open Source)
+* **High-Capacity Gallery Restoration:** Restore up to **20,000 saved images** into the gallery in one click via direct local output folder scanning, supporting smooth browsing during extended continuous generation sessions.
+* **Image Generation from the Panel:** Generate images directly from the Visual Finisher panel, as a single run or in batches with **Batch Count** and **Batch Size**, using the extensions connected to your workflow.
 * **Intuitive Post-Processing & Visual Inspection:** Provides one-click post-processing for a selected image, before-and-after comparison, and zoom inspection directly within your workflow.
 * **Seamless State Preservation:** Retains your last viewed page and selected image when returning to the **Image Gallery** tab in Visual Finisher.
-* **Enterprise & Research Edition (Design Stage)** is a separate edition for organizations that manage large image collections. The design target is to manage records for up to **20 billion images**.
+
+### Enterprise & Research Edition (Design Stage)
+A separate edition for organizations that manage large image collections. It is not a scaled-up Standard Edition: it is a separate architecture, designed from the ground up for finding and reviewing the results you need across very large image archives. The design target is to manage records for up to **20 billion images**. It is not included in the Standard Edition. For deployment and technical consulting inquiries, contact `for999dev@gmail.com`.
 
 ### Release Schedule & Repository Guidance
 * **Availability & Download Location** — The Standard Edition will be available only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher). Installation instructions will be available there at release.
