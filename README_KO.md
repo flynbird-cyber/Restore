@@ -4,16 +4,16 @@
 
 **별(Star)**을 눌러 주시면 더 좋은 확장 기능을 개발하는 데 힘이 됩니다.
 
-## ComfyUI용 VISUAL FINISHER 출시 안내
+## ComfyUI용 VISUAL FINISHER v2.05 출시
 
 이 프로젝트에 관심을 가져주시고 Restore를 사용해 주셔서 대단히 감사합니다.
 
-후처리 및 이미지 검수 전용 확장 도구인 **ComfyUI용 VISUAL FINISHER**의 무료 오픈소스 **일반판(Standard Edition)** 개발을 마치고, 현재 배포 파일을 업로드하고 있습니다. 제 Reddit 게시물([u/FOR_000](https://www.reddit.com/user/FOR_000/))에서 받은 사용자 의견을 직접 반영해 갤러리 복원 한도를 2,000장에서 **저장 이미지 20,000장**으로 확대했습니다.
+후처리 및 이미지 검수 전용 확장 도구인 **ComfyUI용 VISUAL FINISHER**의 무료 오픈소스 **일반판**(Standard Edition)을 출시했습니다. 지금 바로 받을 수 있습니다. 제 Reddit 게시물([u/FOR_000](https://www.reddit.com/user/FOR_000/))에서 받은 사용자 의견을 직접 반영해 갤러리 복원 한도를 2,000장에서 **저장 이미지 20,000장**으로 확대했습니다.
 
 갤러리 복원과 후처리에 더해, 일반판의 Visual Finisher 패널에서도 단일 생성과 **Batch Count**(배치 횟수), **Batch Size**(배치 크기) 설정으로 워크플로우에 연결된 확장 기능을 함께 사용해 이미지를 생성할 수 있도록 만들었습니다. 이 기능을 구현하느라 출시가 늦어진 점, 너그러운 양해 부탁드립니다.
 
-- **공개 예정 시각:** 한국시간 2026년 12월 3일 23:00 ~ 12월 4일 03:00
-- **다운로드:** [Visual Finisher GitHub 저장소](https://github.com/flynbird-cyber/Visual-Finisher)에서만 받을 수 있습니다.
+- **출시:** 한국시간 2026년 12월 3일 — v2.05 일반판
+- **다운로드:** [Visual Finisher GitHub 저장소](https://github.com/flynbird-cyber/Visual-Finisher)에서만 받을 수 있습니다. · [v2.05 릴리스와 설치 ZIP](https://github.com/flynbird-cyber/Visual-Finisher/releases/tag/v2.05)
 
 ### 일반판 (무료 오픈소스)
 
@@ -26,15 +26,15 @@
 
 대규모 이미지 자료를 관리하는 기관을 위한 별도 판입니다. 일반판의 규모를 키운 것이 아니라, 방대한 이미지 자료에서 필요한 결과를 찾고 검토할 수 있도록 처음부터 따로 설계한 구조입니다. 설계 목표는 **최대 200억 장의 이미지 항목**을 관리하는 것입니다. 일반판에는 포함되지 않습니다. 도입과 기술 자문은 `for999dev@gmail.com`으로 문의해 주십시오.
 
-### 출시 일정 및 저장소 안내
+### 다운로드 및 저장소 안내
 
-- **배포 및 다운로드** 일반판은 [Visual Finisher GitHub 저장소](https://github.com/flynbird-cyber/Visual-Finisher)에서만 받을 수 있습니다. 설치 안내는 출시와 함께 해당 저장소에서 확인할 수 있습니다.
+- **배포 및 다운로드** 일반판은 [Visual Finisher GitHub 저장소](https://github.com/flynbird-cyber/Visual-Finisher)에서만 받을 수 있습니다. 설치 안내는 해당 저장소의 README에 있습니다.
 - **개발 및 커뮤니티 소식**은 [Reddit의 u/FOR_000](https://www.reddit.com/user/FOR_000/)에서 확인할 수 있습니다.
 - **기업·연구 및 기술 자문 문의** 기업·연구용 도입과 기술 자문은 `for999dev@gmail.com`으로 문의해 주십시오.
 
-기다려 주시고 성원해 주셔서 진심으로 감사합니다. 출시 공지와 다운로드 링크는 이 README에 업데이트하겠습니다. 최신 소식은 이 페이지에서 확인해 주시기 바랍니다.
+기다려 주시고 성원해 주셔서 진심으로 감사합니다. 앞으로의 소식은 Visual Finisher 저장소와 이 README에 올리겠습니다.
 
-### 출시 빌드 미리보기 (v2.05)
+### 출시 빌드 (v2.05)
 
 ![385장을 복원한 갤러리, 배치 생성 설정, 후처리 설정을 보여주는 Visual Finisher 패널](https://github.com/user-attachments/assets/46ca25fd-eb2c-4288-9eee-a839a54fa015)
 
