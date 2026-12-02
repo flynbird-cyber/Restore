@@ -10,7 +10,7 @@ Your **star** gives me the energy to build even better extensions.
 
 Thank you very much for your interest in this project and for utilizing the current restoration extension.
 
-Development of the free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is progressing smoothly. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**, while a separate **Enterprise & Research architecture** with a design target of up to **20 billion indexed images** is also being designed for institutional and studio workflows.
+Development of the free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is progressing smoothly. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**.
 
 As an independent solo researcher designing and implementing every stage myself, I have needed additional time for repeated image generation tests and final stability verification. However, the current build has already reached a solid level of completeness and quality.
 
@@ -18,16 +18,16 @@ As an independent solo researcher designing and implementing every stage myself,
 
 The Standard Edition will be released as soon as final verification is complete.
 
-### Standard Release & Enterprise Architecture
+### Standard Edition and Enterprise & Research Edition
 * **High-Capacity Gallery Restoration (Standard Edition):** Restore up to **20,000 saved images** into the gallery in one click via direct local output folder scanning, supporting smooth browsing during extended continuous generation sessions.
 * **Intuitive Post-Processing & Visual Inspection:** Provides one-click post-processing for a selected image, before-and-after comparison, and zoom inspection directly within your workflow.
 * **Seamless State Preservation:** Retains your last viewed page and selected image when returning to the **Image Gallery** tab in Visual Finisher.
-* **Enterprise & Research Architecture (Design Stage):** A separate architecture for institutional and studio deployments, with a design target of up to **20 billion indexed images**. The proposed design uses server-side indexing, point-in-time snapshots, and composite-cursor pagination.
+* **Enterprise & Research Edition (Design Stage)** is a separate edition for organizations that manage large image collections. The design target is to manage records for up to **20 billion images**.
 
 ### Release Schedule & Repository Guidance
-* **Availability & Download Location:** Once final verification is complete, this README will link to the dedicated **VISUAL FINISHER** repository, where you will find the download and installation instructions for the Standard Edition.
+* **Availability & Download Location** — The Standard Edition will be available only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher). Installation instructions will be available there at release.
 * **Developer & Community Updates:** [u/FOR_000 on Reddit](https://www.reddit.com/user/FOR_000/)
-* **Enterprise, Research & Consulting Inquiries:** For inquiries regarding the proposed 20-billion-scale Enterprise/Research architecture or technical consulting, please contact `for999dev@gmail.com`.
+* **Enterprise, Research & Consulting Inquiries** — For deployment and technical consulting inquiries, contact `for999dev@gmail.com`.
 
 I sincerely appreciate your patience and support. The release announcement and download link will be updated directly in this README—please check this page for the latest updates.
 
