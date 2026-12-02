@@ -34,28 +34,27 @@
 
 기다려 주시고 성원해 주셔서 진심으로 감사합니다. 출시 공지와 다운로드 링크는 이 README에 업데이트하겠습니다. 최신 소식은 이 페이지에서 확인해 주시기 바랍니다.
 
-### 개발 중 시연 화면
+### 출시 빌드 미리보기 (v2.05)
 
-[![이미지 미리보기, 섬네일, 후처리 설정을 보여주는 Visual Finisher 패널](.github/media/visual-finisher/panel.webp)](.github/media/visual-finisher/panel.webp)
+![385장을 복원한 갤러리, 배치 생성 설정, 후처리 설정을 보여주는 Visual Finisher 패널](https://github.com/user-attachments/assets/46ca25fd-eb2c-4288-9eee-a839a54fa015)
 
-*이전 개발 빌드(`v1.6.1`)에서 촬영한 Visual Finisher 패널입니다.*
+*출시 빌드(`v2.05`)의 Visual Finisher 패널입니다. 저장 이미지 385장을 클릭 한 번으로 복원했고, 배치 생성과 후처리 설정을 한 화면에서 다룹니다.*
 
-**ComfyUI 캔버스 시연 영상 보기(22초, MP4)**
+**시연 영상 보기(24초, MP4):** 갤러리를 복원하고, 선택한 이미지를 후처리한 뒤 처리 전후를 비교합니다.
 
-https://github.com/user-attachments/assets/2d90d856-0012-4a75-8d15-e30916362147
+https://github.com/user-attachments/assets/5589fc06-82ba-49ed-aa74-67aaec8acc5b
 
-<details>
-<summary>ComfyUI 테스트 스크린샷 더 보기</summary>
+![Visual Finisher 패널에서 여러 장의 이미지를 생성하는 화면](https://github.com/user-attachments/assets/e197e136-3843-4a33-ae50-c1cb5c22b7a5)
 
-![생성 이미지, Restore 도구 모음, 생성 진행률을 보여주는 ComfyUI 캔버스](.github/media/visual-finisher/canvas-generation.webp)
+*패널에서 **Batch Count**와 **Batch Size**로 바로 이미지를 생성합니다.*
 
-*ComfyUI 캔버스에서 이미지 생성 결과와 진행률을 확인하는 화면입니다.*
+![후처리 중 ADetailer 얼굴 실시간 미리보기와 진행률 표시](https://github.com/user-attachments/assets/145935a4-7499-4286-bf65-f8d4f9fb882a)
 
-![기본 생성 미리보기, ADetailer 얼굴 미리보기, 저장 결과를 보여주는 ComfyUI 캔버스](.github/media/visual-finisher/base-and-detail-preview.webp)
+*선택한 이미지를 후처리하는 동안 ADetailer가 얼굴을 다듬는 과정을 실시간 미리보기로 확인합니다.*
 
-*기본 생성 및 ADetailer 미리보기와 저장된 결과를 함께 보여줍니다.*
+![Save Image 노드 위 ComfyUI 선택 도구 모음의 Finish Selected Image 버튼](https://github.com/user-attachments/assets/add6bef5-93f9-47a0-b2be-4f3d065e9ad2)
 
-</details>
+*Save Image 노드에서 이미지를 고르고 **✦ Finish Selected Image**를 누르면 ComfyUI 캔버스에서 바로 후처리합니다.*
 
 ---
 
