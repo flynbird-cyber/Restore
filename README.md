@@ -6,17 +6,14 @@ Your **star** gives me the energy to build even better extensions.
 
 ![README views](https://visitor-badge.laobi.icu/badge?page_id=flynbird-cyber.Restore&left_text=README%20views) [![Git clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fflynbird-cyber%2FRestore%2Fmain%2F.github%2Ftraffic%2Fclones.json&query=%24.message&label=Git%20clones&color=blue)](https://github.com/flynbird-cyber/Restore/blob/main/.github/traffic/clones.json)
 
-## Upcoming Release Notice: VISUAL FINISHER for ComfyUI
+## Release Notice: VISUAL FINISHER for ComfyUI
 
 Thank you very much for your interest in this project and for utilizing the current restoration extension.
 
-Development of the free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is progressing smoothly. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**.
+The free open-source **Standard Edition** of **VISUAL FINISHER for ComfyUI**, a dedicated post-processing and visual inspection extension, is complete, and the release files are now being uploaded. In direct response to feedback from Reddit users on my threads ([u/FOR_000](https://www.reddit.com/user/FOR_000/)), the gallery capacity has been expanded from 2,000 to **20,000 saved images**.
 
-As an independent solo researcher designing and implementing every stage myself, I have needed additional time for repeated image generation tests and final stability verification. However, the current build has already reached a solid level of completeness and quality.
-
-* **Current Verification Build:** `v1.6.7`
-
-The Standard Edition will be released as soon as final verification is complete.
+* **Scheduled opening:** December 3, 2026, 23:00 – December 4, 03:00 KST (December 3, 14:00 – 18:00 UTC / 6:00 – 10:00 AM PST)
+* **Download:** Only from the [Visual Finisher GitHub repository](https://github.com/flynbird-cyber/Visual-Finisher)
 
 ### Standard Edition and Enterprise & Research Edition
 * **High-Capacity Gallery Restoration (Standard Edition):** Restore up to **20,000 saved images** into the gallery in one click via direct local output folder scanning, supporting smooth browsing during extended continuous generation sessions.
