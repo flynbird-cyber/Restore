@@ -33,28 +33,27 @@ A separate edition for organizations that manage large image collections. It is 
 
 I sincerely appreciate your patience and support. The release announcement and download link will be updated directly in this README—please check this page for the latest updates.
 
-### Development Preview
+### Release Build Preview (v2.05)
 
-[![Visual Finisher panel with an image preview, thumbnails, and post-processing controls](.github/media/visual-finisher/panel.webp)](.github/media/visual-finisher/panel.webp)
+![Visual Finisher panel with 385 restored images, batch generation settings, and post-processing controls](https://github.com/user-attachments/assets/46ca25fd-eb2c-4288-9eee-a839a54fa015)
 
-*Visual Finisher panel captured in an earlier development build (`v1.6.1`).*
+*The Visual Finisher panel in the release build (`v2.05`): 385 saved images restored in one click, with batch generation and post-processing controls in one place.*
 
-**Watch the ComfyUI canvas demo (22 seconds, MP4)**
+**Watch the demo (24 seconds, MP4):** restore the gallery, post-process a selected image, and compare before and after.
 
-https://github.com/user-attachments/assets/2d90d856-0012-4a75-8d15-e30916362147
+https://github.com/user-attachments/assets/5589fc06-82ba-49ed-aa74-67aaec8acc5b
 
-<details>
-<summary>More screenshots from ComfyUI testing</summary>
+![Generating a batch of images from the Visual Finisher panel](https://github.com/user-attachments/assets/e197e136-3843-4a33-ae50-c1cb5c22b7a5)
 
-![ComfyUI canvas showing an image, Restore controls, and generation progress](.github/media/visual-finisher/canvas-generation.webp)
+*Generate images directly from the panel with **Batch Count** and **Batch Size**.*
 
-*Image generation and progress on the ComfyUI canvas.*
+![Live ADetailer face preview and progress bars during post-processing](https://github.com/user-attachments/assets/145935a4-7499-4286-bf65-f8d4f9fb882a)
 
-![Base generation preview, ADetailer face preview, and saved output on the ComfyUI canvas](.github/media/visual-finisher/base-and-detail-preview.webp)
+*Watch ADetailer refine the face in a live preview while the selected image is post-processed.*
 
-*Base generation and ADetailer previews alongside the saved output.*
+![Finish Selected Image button in the ComfyUI selection toolbox above the Save Image node](https://github.com/user-attachments/assets/add6bef5-93f9-47a0-b2be-4f3d065e9ad2)
 
-</details>
+*Select an image in the Save Image node and click **✦ Finish Selected Image**, right on the ComfyUI canvas.*
 
 ---
 
