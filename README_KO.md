@@ -1,5 +1,7 @@
 # Restore
 
+**Stable Diffusion web UI** · **stable-diffusion-webui** · **Web UI** (AUTOMATIC1111, A1111, SD WebUI, Auto1111)용 확장 기능입니다.
+
 [English](README.md) | 한국어
 
 **별**(Star)을 눌러 주시면 더 좋은 확장 기능을 개발하는 데 힘이 됩니다.
