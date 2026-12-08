@@ -6,6 +6,20 @@ Your **star** gives me the energy to build even better extensions.
 
 ![README views](https://visitor-badge.laobi.icu/badge?page_id=flynbird-cyber.Restore&left_text=README%20views) [![Git clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fflynbird-cyber%2FRestore%2Fmain%2F.github%2Ftraffic%2Fclones.json&query=%24.message&label=Git%20clones&color=blue)](https://github.com/flynbird-cyber/Restore/blob/main/.github/traffic/clones.json)
 
+## 📢 Restore 2.01 is coming soon
+
+A user-friendly update to Restore is on the way.
+
+* **More images:** Restore 4,000 to 5,000 images at once (previously 2,000).
+* **Progress bar:** See restore progress in real time, with estimated total time, remaining time, and the actual elapsed time when finished.
+* **Sort order:** Choose Newest first (default) or Oldest first before restoring.
+* **Instant main preview:** The leftmost image opens as the full original right after restoring, ready for ✨.
+* **Smooth thumbnails:** Thumbnails load in batches of 200, with a clear "Creating thumbnails…" status while the next batch is prepared.
+* **Cleaner panel:** A compact, one-line layout that follows the AUTOMATIC1111 theme.
+
+Update instructions will be posted here after the release.
+Version 1.0.0 keeps working as usual in the meantime.
+
 ## Now Available: VISUAL FINISHER for ComfyUI v2.05
 
 Thank you very much for your interest in this project and for utilizing the current restoration extension.
