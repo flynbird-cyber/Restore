@@ -1,5 +1,7 @@
 # Restore
 
+An extension for **Stable Diffusion web UI** · **stable-diffusion-webui** · **Web UI** (AUTOMATIC1111, A1111, SD WebUI, Auto1111).
+
 English | [한국어](README_KO.md)
 
 Your **star** gives me the energy to build even better extensions.
