@@ -8,19 +8,47 @@ Your **star** gives me the energy to build even better extensions.
 
 ![README views](https://visitor-badge.laobi.icu/badge?page_id=flynbird-cyber.Restore&left_text=README%20views) [![Git clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fflynbird-cyber%2FRestore%2Fmain%2F.github%2Ftraffic%2Fclones.json&query=%24.message&label=Git%20clones&color=blue)](https://github.com/flynbird-cyber/Restore/blob/main/.github/traffic/clones.json)
 
-## 📢 Restore 2.01 is coming soon
+## 📢 Restore 2.01 is now available
 
-A user-friendly update to Restore is on the way.
+Restore up to **5,000 saved PNGs** to the txt2img gallery, track restore progress, and browse originals in newest-first or oldest-first order.
 
-* **More images:** Restore 4,000 to 5,000 images at once (previously 2,000).
-* **Progress bar:** See restore progress in real time, with estimated total time, remaining time, and the actual elapsed time when finished.
-* **Sort order:** Choose Newest first (default) or Oldest first before restoring.
-* **Instant main preview:** The leftmost image opens as the full original right after restoring, ready for ✨.
-* **Smooth thumbnails:** Thumbnails load in batches of 200, with a clear "Creating thumbnails…" status while the next batch is prepared.
-* **Cleaner panel:** A compact, one-line layout that follows the AUTOMATIC1111 theme.
+[GitHub release](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [Installing Restore](#3-installation) · [Updating Restore](#updating-restore)
 
-Update instructions will be posted here after the release.
-Version 1.0.0 keeps working as usual in the meantime.
+## Release Notes
+
+<!-- Add new versions at the top using “version · YYYY-MM-DD”. Use Improved, Added, Changed, and Fixed in that order. Omit empty categories. -->
+
+### v2.01 · 2026-12-09
+
+#### Improved
+
+- Increased the maximum number of images per restore from 2,000 to 5,000.
+- The folder scan now keeps only the most recently modified files needed for the requested count. In a test selecting the newest 4,000 of 32,000 files, selection time fell from 0.657 seconds to 0.087 seconds. The selected files matched the previous method.
+
+#### Added
+
+- Added newest-first and oldest-first display orders. The main preview opens with the original behind the leftmost thumbnail.
+- Added **Selected image** beside the image count. It shows the selected thumbnail's position in the current sort order and the number of images actually restored.
+- Added a collapsed **Restore on GitHub** section below the restore status. Expand it to see the joke and the **Visit GitHub** button, which opens the Restore repository in a new tab.
+- Added a restore progress bar. It measures reading against the requested count, shows 99% while updating the gallery, and shows 100% with the actual count once the main preview and the first visible thumbnails are ready. It also shows an approximate total and remaining time while reading and the measured elapsed time on success. The status reports PNGs skipped for missing generation data when applicable. Restore can still run when the progress display is unavailable.
+
+#### Changed
+
+- Reworked the Restore panel to fit AUTOMATIC1111. The directory field fills its row, the compact Restore Images button uses the same primary colors as Generate, and the slim progress indicator starts gray at 0% and fills in deep blue.
+
+#### Fixed
+
+- Reduced gallery load after large restores by starting with one original and preparing thumbnails in groups of 200. The status row shows “Creating thumbnails…” while a subsequent group is prepared.
+- The WebUI image viewer uses the original PNG when opening or navigating restored images.
+- The restore progress bar keeps its gray and deep blue colors when Chrome's Auto Dark feature is enabled.
+- Upgrading from 1.0.0 preserves the saved restore count and applies the new 5,000-image limit despite the old slider maximum in the WebUI settings.
+- The restore count field shows the 1–5,000 range. If the count is invalid, correct the digits or clear the field and enter a new number.
+
+### v1.0.0 · 2026-11-26
+
+#### Added
+
+- First public release of Restore for AUTOMATIC1111.
 
 ## Now Available: VISUAL FINISHER for ComfyUI v2.05
 
@@ -93,12 +121,12 @@ Restore loads saved PNG images and their embedded generation information directl
 
 ## 2. Features
 
-- Batch restoration of up to 2,000 images.
+- Batch restoration of up to 5,000 images.
 - Direct restoration to the existing txt2img output gallery.
 - Restoration of embedded PNG generation information.
 - No separate gallery tab required.
 - Automatic detection of the default image output directory.
-- Recursive scanning of the specified directory and its subdirectories.
+- Single-pass selection of the newest PNGs in the specified directory and its subdirectories.
 - References original PNG files.
 - No regeneration, modification, or deletion of original images.
 - No additional dependencies required in the supported environment.
@@ -113,20 +141,41 @@ Restore loads saved PNG images and their embedded generation information directl
 5. Click **Install**.
 6. After installation is complete, select the **Installed** tab.
 7. Verify that Restore is installed and its checkbox is enabled.
-8. Click **Apply and restart UI**. The WebUI restarts automatically.
-9. Open the **txt2img** tab and check that **Restore saved txt2img gallery (PNG)** is available.
+8. Click **Apply and restart UI** and follow the one-time startup steps below.
+
+### Updating Restore
+
+1. Open **Extensions → Installed** and click **Check for updates**.
+2. If a Restore update is available, make sure its checkbox in the **Update** column is selected.
+3. Click **Apply and restart UI** and follow the one-time startup steps below.
+
+### One-time startup after installation or update
+
+1. Wait for the terminal to print a new `Model loaded in …` message, then wait about five more seconds.
+2. Close the WebUI browser tab and the terminal running WebUI. Start WebUI again.
+3. Wait for `Model loaded in …` in the new terminal, then wait about five more seconds. Open WebUI in the browser and refresh the page once.
+4. Open **txt2img**, check that **Restore Gallery** is available, and start working.
+
+Use these steps once after installation or an update. Start WebUI as usual on later launches. If model loading at startup is disabled, wait for `Startup time:` and then about five more seconds at each startup in this procedure.
 
 ## 4. Usage
 
 1. Open the **txt2img** tab.
-2. Expand **Restore saved txt2img gallery (PNG)**.
+2. Expand **Restore Gallery**.
 3. Check the image directory under **Image directory**.
-4. Set the number of images to restore under **Last N images**.
-   - Range: 1–2,000
+4. Enter the number of images under **Images to restore (1–5,000)** and choose **Newest first** (default) or **Oldest first** under **Sort order**.
+   - Range: 1–5,000
    - Default: 1,000
    - Restore first selects up to N of the most recently modified PNG files. It skips files without embedded generation parameters, so the restored count can be lower than N.
-5. Click **Restore PNGs to txt2img gallery**.
-6. Select an image in the restored gallery and continue processing.
+5. Click **Restore Images**.
+6. Select an image in the thumbnail strip and continue processing.
+
+For a user-friendly restore experience, the main preview opens the original behind the leftmost thumbnail. By default, this is the newest restored image, so you can pick up where you left off. With **Oldest first**, the oldest image in the restored set appears on the left instead. To change the sort order, select the order you want and click **Restore Images** again.
+
+**Selected image** counts from the left of the restored thumbnail strip. For example, `521 / 1000` means the 521st image out of 1,000 restored.
+After using **✨**, the upscaled image replaces the selected thumbnail at the same position. The thumbnail strip and **Selected image** continue to follow gallery navigation.
+
+The more images you restore, the longer it may take for the **✨** result to appear in the gallery after processing finishes. This delay is normal. Please wait for the gallery to update.
 
 ## 5. Using the restored gallery
 
@@ -193,6 +242,7 @@ Restore does not automatically restore all previous extension settings.
 ## 7. Compatibility and limitations
 
 - Designed for AUTOMATIC1111 v1.10.x and Gradio 3.41.x.
+- With `--no-gradio-queue`, the progress bar shows the start and final result without live updates.
 - Compatibility with other versions has not been verified.
 - Supports PNG files containing embedded generation parameters.
 - PNG files without generation parameters are excluded.
@@ -211,7 +261,7 @@ Report Restore-specific bugs and feature requests through GitHub Issues.
 
 - Developer: FOR_000 (Reddit: u/FOR_000)
 - Location: Seoul, Republic of Korea
-- Source code: Python, 132 lines
+- Source code: Python (392 lines), JavaScript (496 lines), and CSS (196 lines)
 
 ## 10. License
 

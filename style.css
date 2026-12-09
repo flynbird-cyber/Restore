@@ -1,0 +1,196 @@
+#restore-txt2img-panel .restore-fields-row {
+    display: grid;
+    grid-template-columns: 6.5625rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.25rem;
+}
+
+#restore-txt2img-panel .restore-fields-row > .form {
+    min-width: 0 !important;
+}
+
+#restore-txt2img-panel .restore-options-controls {
+    min-width: 0;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    padding-block: 0.3rem;
+}
+
+#restore-txt2img-panel .restore-options-controls > .form,
+#restore-txt2img-panel .restore-count-controls > .form {
+    flex: 0 1 auto;
+    flex-grow: 0 !important;
+    width: max-content;
+    max-width: 100%;
+    min-width: 0 !important;
+}
+
+#restore-txt2img-panel .restore-count-controls {
+    flex: 0 1 auto;
+    width: max-content;
+    max-width: 100%;
+    min-width: 0;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+}
+
+#restore-txt2img-panel .restore-count-controls > .restore-selection-count {
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+}
+
+#restore-txt2img-panel [data-restore-selection] {
+    white-space: nowrap;
+}
+
+#restore-image-directory,
+#restore-sort-order,
+#restore-image-count {
+    padding: 0;
+}
+
+#restore-sort-order {
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+}
+
+#restore-image-count {
+    flex: 0 1 auto;
+    width: max-content;
+    max-width: 100%;
+}
+
+#restore-image-count label {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.6rem;
+}
+
+#restore-image-count label > * {
+    margin-block: 0;
+}
+
+#restore-image-count :is(input, textarea) {
+    width: 6.75rem;
+    resize: none;
+}
+
+#restore-sort-order .wrap > label,
+#restore-txt2img-panel .restore-github-row > button,
+#restore-txt2img-gallery-button {
+    border-radius: max(var(--input-radius, 0.4rem), 0.4rem);
+}
+
+#restore-txt2img-gallery-button {
+    flex: 0 0 auto;
+    margin-inline-start: auto;
+    min-height: 3.15em;
+    padding-block: 0;
+    white-space: nowrap;
+}
+
+.gradio-container:has(#txt2img_generate_box.generate-box-compact) #restore-txt2img-gallery-button {
+    min-height: 2.1em;
+}
+
+#restore-txt2img-panel .restore-progress-row,
+#restore-txt2img-panel .restore-status-row,
+#restore-txt2img-panel .restore-github-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+}
+
+#restore-txt2img-panel .restore-status-row {
+    padding: var(--block-padding);
+    border: var(--block-border-width) solid var(--block-border-color);
+    border-radius: var(--block-radius);
+    background: var(--block-background-fill);
+    font-weight: 700;
+}
+
+#restore-txt2img-panel .restore-upscale-note {
+    flex-basis: 100%;
+    font-weight: normal;
+}
+
+#restore-txt2img-gallery-status [data-restore-count-limit],
+#restore-txt2img-gallery-status[data-restore-count-invalid] .restore-status-row > :not([data-restore-count-limit]) {
+    display: none;
+}
+
+#restore-txt2img-gallery-status[data-restore-count-invalid] [data-restore-count-limit] {
+    display: inline;
+}
+
+#restore-txt2img-panel .restore-progress-row {
+    margin-block-start: 2px;
+}
+
+#restore-txt2img-panel .restore-progress-track {
+    position: relative;
+    flex: 1 1 10rem;
+    min-width: 6rem;
+    block-size: 0.3rem;
+    border-radius: 999px;
+    background: linear-gradient(to right,
+        #456fa3 0 var(--restore-progress-percent), #555 var(--restore-progress-percent) 100%);
+    color-scheme: only light;
+    forced-color-adjust: none;
+}
+
+#restore-txt2img-panel .restore-progress-track progress {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+#restore-txt2img-panel [data-restore-thumbnail-status] {
+    margin-inline-start: auto;
+    white-space: nowrap;
+}
+
+#restore-txt2img-panel [data-restore-thumbnail-status][hidden] {
+    display: none;
+}
+
+#restore-txt2img-panel .restore-github-row > button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+#restore-txt2img-panel .restore-github-row > .block {
+    flex: 1 1 16rem;
+    min-width: 0;
+}
+
+#restore-txt2img-panel .restore-github-row > .restore-github-version {
+    flex: 0 1 auto;
+    width: max-content;
+    max-width: 100%;
+    margin-inline-start: auto;
+    text-align: end;
+}
+
+#restore-txt2img-panel .restore-github-version p {
+    margin-block: 0;
+    font-size: var(--text-sm, 0.875rem);
+}
+
+#txt2img_gallery:has(img[data-restore-source]) .grid-wrap {
+    visibility: hidden;
+}
+
+#txt2img_gallery:has(img[data-restore-source]) .grid-container > * {
+    display: none !important;
+}
+
+#txt2img_gallery:has(img[data-restore-source]) .thumbnails {
+    justify-content: flex-start;
+}
