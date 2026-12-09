@@ -18,19 +18,19 @@
 
 ### Changed
 
-- Reworked the Restore panel to fit AUTOMATIC1111. The directory field fills its row, the compact Restore Images button uses the same primary colors as Generate, and the slim progress indicator starts gray at 0% and fills in deep blue.
+- Reworked the Restore panel to fit the Web UI. The directory field fills its row, the compact Restore Images button uses the same primary colors as Generate, and the slim progress indicator starts gray at 0% and fills in deep blue.
 
 ### Fixed
 
 - Reduced gallery load after large restores by starting with one original and preparing thumbnails in groups of 200. The status row shows “Creating thumbnails…” while a subsequent group is prepared.
-- The WebUI image viewer uses the original PNG when opening or navigating restored images.
+- The Web UI image viewer uses the original PNG when opening or navigating restored images.
 - The restore progress bar keeps its gray and deep blue colors when Chrome's Auto Dark feature is enabled.
-- Upgrading from 1.0.0 preserves the saved restore count and applies the new 5,000-image limit despite the old slider maximum in the WebUI settings.
+- Upgrading from 1.0.0 preserves the saved restore count and applies the new 5,000-image limit despite the old slider maximum in the Web UI settings.
 - The restore count field shows the 1–5,000 range. If the count is invalid, correct the digits or clear the field and enter a new number.
 
 ### Verification
 
-- **Environment** — Windows, Stable Diffusion web UI (AUTOMATIC1111) v1.10.1 series.
+- **Environment** — Windows, Stable Diffusion web UI (AUTOMATIC1111) `v1.10.1-96-g1937682a`, Python 3.10.6.
 - **Measured restore** — 5,000 saved PNGs with generation metadata in 21.3 seconds. This is the elapsed time shown when Restore finished, including the first full-size preview and the initial visible thumbnails. [Test screenshot](docs/images/restore-v2.01/restored-gallery.webp)
 - **Upgrade path** — Verified 1.0.0 → 2.01 through the Extensions update flow and shared one-time startup steps. Checked thumbnail selection, Hires. fix and ADetailer post-processing, and retention of the selection. [Update instructions](README.md#updating-restore) · [Installed version screenshot](docs/images/restore-v2.01/installed-version.webp)
 
@@ -38,11 +38,11 @@
 
 ### Added
 
-- First public release of Restore for AUTOMATIC1111.
+- First public release of Restore for Stable Diffusion web UI.
 
 - Restored up to 2,000 saved PNGs with generation metadata directly to the existing txt2img gallery.
-- Continued Hires. fix and ADetailer with the current WebUI settings while preserving the source files.
-- Tested restoration and post-processing with 100 images on AUTOMATIC1111 v1.10.x and Gradio 3.41.x. [1.0.0 GitHub release](https://github.com/flynbird-cyber/Restore/releases/tag/v1.0.0)
+- Continued Hires. fix and ADetailer with the current Web UI settings while preserving the source files.
+- Tested restoration and post-processing with 100 images on Stable Diffusion web UI (AUTOMATIC1111) v1.10.x and Gradio 3.41.x. [1.0.0 GitHub release](https://github.com/flynbird-cyber/Restore/releases/tag/v1.0.0)
 
 ### Original 100-image demo
 

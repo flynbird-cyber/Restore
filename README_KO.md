@@ -18,7 +18,7 @@
 
 ## 설치
 
-1. AUTOMATIC1111 WebUI 실행.
+1. Stable Diffusion web UI를 실행합니다.
 2. **Extensions** 탭 선택.
 3. **Install from URL** 선택.
 4. **URL for extension's git repository** 입력란에 `https://github.com/flynbird-cyber/Restore.git` 입력. 나머지 입력란은 공란으로 유지.
@@ -41,11 +41,11 @@
 
 1. 터미널에 `Model loaded in …`이 다시 표시되면 약 5초 기다립니다.
 
-   ![WebUI 터미널 하단의 Model loaded in 6.2s 문구가 노란 박스로 표시된 화면](docs/images/restore-v2.01/model-loaded.webp)
+   ![Web UI 터미널 하단의 Model loaded in 6.2s 문구가 노란 박스로 표시된 화면](docs/images/restore-v2.01/model-loaded.webp)
 
    *찾아야 할 줄은 터미널 하단의 노란 박스 안에 있습니다. 화면의 6.2초는 이 테스트에서 모델을 불러오는 데 걸린 시간입니다.*
 
-2. WebUI 브라우저 탭과 WebUI를 실행한 터미널을 모두 닫고 WebUI를 다시 실행합니다.
+2. Web UI 브라우저 탭과 WebUI를 실행한 터미널을 모두 닫고 WebUI를 다시 실행합니다.
 3. 새 터미널에 `Model loaded in …`이 표시되면 다시 약 5초 기다립니다. 브라우저에서 WebUI를 연 뒤 한 번 새로고침합니다.
 4. **txt2img** 탭에서 **Restore Gallery**가 보이면 작업을 시작합니다.
 
@@ -76,7 +76,7 @@
 
 ### 복원 진행률 읽기
 
-**Restore Gallery** 안의 진행률 막대에서 현재 단계를 확인할 수 있습니다. WebUI 대기열을 켜 두면 이미지를 읽는 동안 예상 총 시간과 남은 시간이 갱신됩니다. **99%**에서는 갤러리에 이미지를 반영하고 있습니다. **100%**가 되면 메인 미리보기와 처음 보이는 썸네일이 준비되고, 실제 복원 장수와 소요 시간이 표시됩니다.
+**Restore Gallery** 안의 진행률 막대에서 현재 단계를 확인할 수 있습니다. Web UI 대기열을 켜 두면 이미지를 읽는 동안 예상 총 시간과 남은 시간이 갱신됩니다. **99%**에서는 갤러리에 이미지를 반영하고 있습니다. **100%**가 되면 메인 미리보기와 처음 보이는 썸네일이 준비되고, 실제 복원 장수와 소요 시간이 표시됩니다.
 
 ![이미지 읽기 25%에서 예상 총 시간과 남은 시간이 노란색으로 표시된 복원 진행률 화면](docs/images/restore-v2.01/restore-progress.webp)
 
@@ -92,9 +92,9 @@
 
 2. **미리보기 위 WebUI의 진행률을 확인합니다.** 이 예시에서 왼쪽 **Restore 100%**는 갤러리 복원이 끝났다는 뜻입니다. 미리보기 위 **74%**는 Hires. fix와 ADetailer 처리 진행률입니다. 얼굴 위의 파란 박스는 ADetailer가 검출한 영역입니다.
 
-   ![왼쪽 복원 진행률은 100%, 미리보기 위 WebUI 진행률은 74%이며 ADetailer가 얼굴을 검출한 화면](docs/images/restore-v2.01/adetailer-progress.webp)
+   ![왼쪽 복원 진행률은 100%, 미리보기 위 Web UI 진행률은 74%이며 ADetailer가 얼굴을 검출한 화면](docs/images/restore-v2.01/adetailer-progress.webp)
 
-3. **같은 갤러리 위치에서 결과를 확인합니다.** WebUI 처리가 끝나고 갤러리가 갱신되면 이 예시에서는 **Selected image: 64 / 5000**이 그대로 표시됩니다.
+3. **같은 갤러리 위치에서 결과를 확인합니다.** Web UI 처리가 끝나고 갤러리가 갱신되면 이 예시에서는 **Selected image: 64 / 5000**이 그대로 표시됩니다.
 
    ![후처리 결과가 갤러리에 표시되고 선택 위치가 5,000장 중 64번째로 유지된 화면](docs/images/restore-v2.01/upscale-complete.webp)
 
@@ -133,13 +133,13 @@ txt2img 갤러리에서 생성정보를 확인하고 이미지를 전송·저장
 <details>
 <summary>Hires. fix와 ADetailer 처리 화면 더 보기</summary>
 
-*WebUI 처리 진행률이 70%일 때의 미리보기입니다.*
+*Web UI 처리 진행률이 70%일 때의 미리보기입니다.*
 
-![Hires. fix가 활성화된 상태에서 WebUI 처리가 70% 진행된 화면](docs/images/restore-v2.01/upscale-in-progress.webp)
+![Hires. fix가 활성화된 상태에서 Web UI 처리가 70% 진행된 화면](docs/images/restore-v2.01/upscale-in-progress.webp)
 
-*WebUI 처리가 91%일 때 나타난 얼굴 확대 미리보기입니다.*
+*Web UI 처리가 91%일 때 나타난 얼굴 확대 미리보기입니다.*
 
-![WebUI 처리 91%에서 얼굴이 크게 표시된 실시간 미리보기](docs/images/restore-v2.01/adetailer-live-preview.webp)
+![Web UI 처리 91%에서 얼굴이 크게 표시된 실시간 미리보기](docs/images/restore-v2.01/adetailer-live-preview.webp)
 
 </details>
 
@@ -185,18 +185,18 @@ txt2img 갤러리에서 생성정보를 확인하고 이미지를 전송·저장
 
 필요한 기능과 파라미터를 설정하고 복원된 갤러리에서 이미지를 선택한 후 **✨ 버튼**을 클릭합니다.
 
-추가 생성 및 보정 기능은 현재 WebUI 설정값을 사용합니다.
+추가 생성 및 보정 기능은 현재 Web UI 설정값을 사용합니다.
 
 ## 호환성 및 문제 해결
 
-- AUTOMATIC1111 v1.10.x 및 Gradio 3.41.x 기준으로 설계했습니다. 이 환경에서는 설치 후 기존 txt2img 갤러리에서 바로 복원할 수 있으며 추가 패키지가 필요하지 않습니다.
-- A1111을 `--no-gradio-queue` 옵션으로 실행하면 진행률 막대에 시작과 최종 결과가 표시되며 중간 진행률은 실시간으로 갱신되지 않습니다.
+- Stable Diffusion web UI (AUTOMATIC1111) v1.10.x 및 Gradio 3.41.x 기준으로 설계했습니다. 이 환경에서는 설치 후 기존 txt2img 갤러리에서 바로 복원할 수 있으며 추가 패키지가 필요하지 않습니다.
+- Web UI를 `--no-gradio-queue` 옵션으로 실행해도 복원은 정상 작동합니다. 진행률 막대에는 시작과 최종 결과가 표시됩니다.
 - 다른 버전의 호환성은 확인되지 않음.
 - 생성 파라미터가 내장된 PNG 파일 지원.
 - 생성 파라미터가 없는 PNG 파일은 복원 대상에서 제외.
 - 파일의 최종 수정시간을 기준으로 최근 이미지 선정.
 - 삭제되거나 저장되지 않은 이미지 복구 기능은 지원하지 않음.
-- WebUI 전체 설정 복원 기능은 지원하지 않음.
+- Web UI 전체 설정 복원 기능은 지원하지 않음.
 - 원본 이미지 파일 수정 및 삭제 없음.
 - 신뢰할 수 있는 로컬 사용자를 대상으로 설계.
 - 신뢰할 수 없는 원격 사용자에게 노출하지 말 것.
@@ -210,7 +210,8 @@ txt2img 갤러리에서 생성정보를 확인하고 이미지를 전송·저장
 
 ## 라이선스
 
-[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)의 조건에 따라 사용, 수정, 재배포 및 상업적 사용이 가능합니다.
+- [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)의 조건에 따라 사용, 수정, 재배포 및 상업적 사용이 가능합니다.
+- **별도 상업 라이선스** — [개발자에게 문의](#개발자-및-문의)해 주세요.
 
 Copyright © 2026 FOR_000
 
@@ -218,7 +219,7 @@ Copyright © 2026 FOR_000
 
 [u/FOR_000](https://www.reddit.com/user/FOR_000/) · [for999dev@gmail.com](mailto:for999dev@gmail.com)
 
-별도 상업 라이선스는 위 이메일로 문의해 주세요. 협업·자문·연구 문의를 환영합니다.
+협업·자문·연구 문의를 환영합니다.
 
 <a name="릴리즈-노트"></a>
 

@@ -18,7 +18,7 @@ Restore up to **5,000 saved PNGs** and their generation metadata to the txt2img 
 
 ## Installation
 
-1. Open AUTOMATIC1111 WebUI.
+1. Open Stable Diffusion web UI.
 2. Select the **Extensions** tab.
 3. Select **Install from URL**.
 4. Enter `https://github.com/flynbird-cyber/Restore.git` in **URL for extension's git repository**. Leave the other fields blank.
@@ -41,15 +41,15 @@ If you already have 1.0.0, update your existing installation with these steps.
 
 1. Wait for the terminal to print a new `Model loaded in …` message, then wait about five more seconds.
 
-   ![The WebUI terminal with Model loaded in 6.2s outlined in yellow near the bottom](docs/images/restore-v2.01/model-loaded.webp)
+   ![The Web UI terminal with Model loaded in 6.2s outlined in yellow near the bottom](docs/images/restore-v2.01/model-loaded.webp)
 
    *The boxed line is near the bottom of the terminal. The 6.2 seconds shown is how long the model took to load in this test.*
 
-2. Close the WebUI browser tab and the terminal running WebUI. Start WebUI again.
-3. Wait for `Model loaded in …` in the new terminal, then wait about five more seconds. Open WebUI in the browser and refresh the page once.
+2. Close the Web UI browser tab and the terminal running Web UI. Start Web UI again.
+3. Wait for `Model loaded in …` in the new terminal, then wait about five more seconds. Open Web UI in the browser and refresh the page once.
 4. Open **txt2img**, check that **Restore Gallery** is available, and start working.
 
-Use these steps once after installation or an update. Start WebUI as usual on later launches. If model loading at startup is disabled, wait for `Startup time:` and then about five more seconds at each startup in this procedure.
+Use these steps once after installation or an update. Start Web UI as usual on later launches. If model loading at startup is disabled, wait for `Startup time:` and then about five more seconds at each startup in this procedure.
 
 ### Check the installed version
 
@@ -61,7 +61,7 @@ In **txt2img**, expand **Restore Gallery → Restore on GitHub**. Look for **Cur
 
 1. Open the **txt2img** tab.
 2. Expand **Restore Gallery**.
-3. Check the source folder under **Image directory**. Restore starts with the image output directory configured in WebUI.
+3. Check the source folder under **Image directory**. Restore starts with the image output directory configured in Web UI.
 4. Enter the number of images under **Images to restore (1–5,000)** and choose **Newest first** (default) or **Oldest first** under **Sort order**.
    - Range: 1–5,000
    - Default: 1,000
@@ -72,11 +72,11 @@ In **txt2img**, expand **Restore Gallery → Restore on GitHub**. Look for **Cur
 
 6. Select an image in the thumbnail strip and continue processing.
 
-For a user-friendly restore experience, the main preview opens the original behind the leftmost thumbnail. By default, this is the newest restored image, so you can pick up where you left off. With **Oldest first**, the oldest image in the restored set appears on the left instead. To change the sort order, select the order you want and click **Restore Images** again.
+The main preview opens the original behind the leftmost thumbnail. By default, this is the newest restored image, so you can pick up where you left off. With **Oldest first**, the oldest image in the restored set appears on the left instead. To change the sort order, select the order you want and click **Restore Images** again.
 
 ### Reading the restore progress bar
 
-The bar inside **Restore Gallery** shows the current stage. With the WebUI queue enabled, the estimated total and remaining times update as Restore reads the images. At **99%**, Restore is updating the gallery. At **100%**, the main preview and first visible thumbnails are ready, and the bar shows how many images were restored and how long it took.
+The bar inside **Restore Gallery** shows the current stage. With the Web UI queue enabled, the estimated total and remaining times update as Restore reads the images. At **99%**, Restore is updating the gallery. At **100%**, the main preview and first visible thumbnails are ready, and the bar shows how many images were restored and how long it took.
 
 ![The restore progress bar at 25 percent while reading images, with estimated total and remaining times outlined in yellow](docs/images/restore-v2.01/restore-progress.webp)
 
@@ -90,11 +90,11 @@ The bar inside **Restore Gallery** shows the current stage. With the WebUI queue
 
    ![Image 64 of 5,000 is selected, with the position outlined in yellow and the sparkle upscale button circled in red](docs/images/restore-v2.01/selected-image-and-upscale.webp)
 
-2. **Watch the WebUI progress above the preview.** In this example, Restore has already reached **100%** on the left. The **74%** above the preview belongs to the Hires. fix and ADetailer processing run. The blue face box shows the area detected by ADetailer.
+2. **Watch the Web UI progress above the preview.** In this example, Restore has already reached **100%** on the left. The **74%** above the preview belongs to the Hires. fix and ADetailer processing run. The blue face box shows the area detected by ADetailer.
 
-   ![The completed Restore progress at 100 percent and the separate WebUI processing bar at 74 percent, with the face detected by ADetailer](docs/images/restore-v2.01/adetailer-progress.webp)
+   ![The completed Restore progress at 100 percent and the separate Web UI processing bar at 74 percent, with the face detected by ADetailer](docs/images/restore-v2.01/adetailer-progress.webp)
 
-3. **Check the result in the same gallery position.** After WebUI finishes and the gallery updates, this example still shows **Selected image: 64 / 5000**.
+3. **Check the result in the same gallery position.** After Web UI finishes and the gallery updates, this example still shows **Selected image: 64 / 5000**.
 
    ![The result is visible in the gallery and the yellow outline shows the same selected position, 64 of 5,000](docs/images/restore-v2.01/upscale-complete.webp)
 
@@ -128,18 +128,18 @@ https://github.com/user-attachments/assets/b1d1c62f-8343-456a-a623-62b19208cf0b
 
 ## Using the restored gallery
 
-You can inspect generation parameters, transfer images, save files, or run further processing from the txt2img gallery. WebUI and its extensions run the functions below using their current settings. Availability depends on the installed versions, models, and configuration.
+You can inspect generation parameters, transfer images, save files, or run further processing from the txt2img gallery. Web UI and its extensions run the functions below using their current settings. Availability depends on the installed versions, models, and configuration.
 
 <details>
 <summary>More screenshots from the Hires. fix and ADetailer run</summary>
 
-*The WebUI preview while processing is at 70%.*
+*The Web UI preview while processing is at 70%.*
 
-![WebUI processing at 70 percent with Hires. fix enabled](docs/images/restore-v2.01/upscale-in-progress.webp)
+![Web UI processing at 70 percent with Hires. fix enabled](docs/images/restore-v2.01/upscale-in-progress.webp)
 
 *A close-up in the live preview while processing is at 91%.*
 
-![The close-up face preview during WebUI processing at 91 percent](docs/images/restore-v2.01/adetailer-live-preview.webp)
+![The close-up face preview during Web UI processing at 91 percent](docs/images/restore-v2.01/adetailer-live-preview.webp)
 
 </details>
 
@@ -185,18 +185,18 @@ You can inspect generation parameters, transfer images, save files, or run furth
 
 Configure the required functions and parameters, select an image in the restored gallery, and click the **✨ button**.
 
-Additional generation and correction functions use the current WebUI settings.
+Additional generation and correction functions use the current Web UI settings.
 
 ## Compatibility and troubleshooting
 
-- Designed for AUTOMATIC1111 v1.10.x and Gradio 3.41.x. In this environment, Restore uses the existing txt2img gallery and needs no extra packages.
-- With `--no-gradio-queue`, the progress bar shows the start and final result without live updates.
+- Designed for Stable Diffusion web UI (AUTOMATIC1111) v1.10.x and Gradio 3.41.x. In this environment, Restore uses the existing txt2img gallery and needs no extra packages.
+- With `--no-gradio-queue`, Restore still works normally. The progress bar shows the start and the final result.
 - Compatibility with other versions has not been verified.
 - Supports PNG files containing embedded generation parameters.
 - PNG files without generation parameters are excluded.
 - Recent images are selected by file modification time.
 - Does not recover deleted or unsaved images.
-- Does not restore all WebUI settings.
+- Does not restore all Web UI settings.
 - Does not modify or delete original image files.
 - Intended for trusted local users.
 - Do not expose this extension to untrusted remote users.
@@ -210,7 +210,8 @@ Use GitHub Issues for bug reports and feature requests. Include the host and ext
 
 ## License
 
-[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE) permits use, modification, and redistribution, including commercial use, under its terms.
+- The [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE) permits use, modification, and redistribution, including commercial use, under its terms.
+- **Separate commercial license** — [Contact the developer](#developer-and-contact) to discuss terms.
 
 Copyright © 2026 FOR_000
 
@@ -218,7 +219,7 @@ Copyright © 2026 FOR_000
 
 [u/FOR_000](https://www.reddit.com/user/FOR_000/) · [for999dev@gmail.com](mailto:for999dev@gmail.com)
 
-For a separate commercial license, use the email above. Collaboration, consulting, and research inquiries are welcome.
+Collaboration, consulting, and research inquiries are welcome.
 
 <a name="release-notes"></a>
 
