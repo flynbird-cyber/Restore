@@ -10,7 +10,11 @@
 
 저장된 PNG를 한 번에 **최대 5,000장**까지 txt2img 갤러리로 복원하고, 진행률을 확인하며 최신순 또는 오래된순으로 원본을 탐색할 수 있습니다.
 
-[GitHub 릴리스](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [설치 방법](#3-설치) · [업데이트 방법](#restore-업데이트)
+[GitHub 릴리스](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [설치 방법](#3-설치) · [업데이트 방법](#restore-업데이트) · [첫 복원](#첫-복원) · [복원 이미지 확대](#이미지-선택부터-결과-확인까지)
+
+![저장 이미지 5,000장을 복원한 Restore Gallery에서 원본 미리보기와 아래쪽 썸네일 띠가 표시된 화면](docs/images/restore-v2.01/restored-gallery.webp)
+
+*이번 Windows 실기 테스트에서는 저장된 PNG 5,000장을 21.3초에 복원했습니다. 첫 이미지의 원본이 미리보기에 열리고 썸네일 띠에서 이미지를 탐색할 수 있습니다.*
 
 ## 릴리즈 노트
 
@@ -147,19 +151,34 @@ Restore는 저장된 PNG 이미지와 내장 생성정보를 기존 txt2img 출�
 ### Restore 업데이트
 
 1. **Extensions → Installed**에서 **Check for updates**를 누릅니다.
-2. Restore 업데이트가 있으면 **Update** 열에서 Restore의 체크박스가 선택되어 있는지 확인합니다.
+2. Restore 행에 **new commits**가 표시되면, 해당 행의 **Update** 열에서 체크박스가 선택되어 있는지 확인합니다.
 3. **Apply and restart UI**를 누르고 아래의 최초 기동 절차를 따릅니다.
+
+![업데이트 확인과 적용 후 재시작 버튼이 빨간색으로, new commits가 표시된 Restore 행이 노란색으로 강조된 Extensions 화면](docs/images/restore-v2.01/check-for-update.webp)
 
 ### 설치 또는 업데이트 직후 최초 기동
 
 1. 터미널에 `Model loaded in …`이 다시 표시되면 약 5초 기다립니다.
+
+   ![WebUI 터미널 하단의 Model loaded in 6.2s 문구가 노란 박스로 표시된 화면](docs/images/restore-v2.01/model-loaded.webp)
+
+   *찾아야 할 줄은 터미널 하단의 노란 박스 안에 있습니다. 화면의 6.2초는 이 테스트에서 모델을 불러오는 데 걸린 시간입니다.*
+
 2. WebUI 브라우저 탭과 WebUI를 실행한 터미널을 모두 닫고 WebUI를 다시 실행합니다.
 3. 새 터미널에 `Model loaded in …`이 표시되면 다시 약 5초 기다립니다. 브라우저에서 WebUI를 연 뒤 한 번 새로고침합니다.
 4. **txt2img** 탭에서 **Restore Gallery**가 보이면 작업을 시작합니다.
 
 새로 설치하거나 업데이트한 직후 한 번만 이 절차를 진행하세요. 이후에는 평소처럼 WebUI를 실행해 사용하시면 됩니다. 시작 시 모델 로딩을 꺼 둔 경우에는 이 절차의 두 기동 모두에서 `Startup time:`이 표시된 뒤 약 5초 기다리세요.
 
+### 설치 버전 확인
+
+**txt2img**에서 **Restore Gallery → Restore on GitHub**를 펼치면 오른쪽에 **Current version 2.01**이 표시됩니다.
+
+![Restore on GitHub 메뉴를 펼쳤을 때 오른쪽의 Current version 2.01이 노란색으로 표시된 화면](docs/images/restore-v2.01/installed-version.webp)
+
 ## 4. 사용법
+
+### 첫 복원
 
 1. **txt2img** 탭 선택.
 2. **Restore Gallery** 메뉴 열기.
@@ -169,14 +188,23 @@ Restore는 저장된 PNG 이미지와 내장 생성정보를 기존 txt2img 출�
    - 기본값: 1,000장
    - 최근 수정된 PNG를 최대 N개 골라 확인합니다. 생성정보가 내장되지 않은 PNG는 건너뛰므로 실제 복원 수는 설정값보다 적을 수 있습니다.
 5. **Restore Images** 버튼 클릭.
+
+   ![Restore Gallery에서 정렬과 복원 장수 입력칸이 노란색으로, Restore Images 버튼이 빨간색으로 표시된 화면](docs/images/restore-v2.01/restore-controls.webp)
+
 6. 가로 썸네일 띠에서 이미지 선택 및 후속 작업 진행.
 
 사용자 친화적 복원을 위해 가로 썸네일 띠 맨 왼쪽 이미지의 원본을 메인 미리보기에 바로 표시합니다. 기본값에서는 가장 최근 이미지가 열려 중단한 작업을 이어가기 쉽습니다. 오래된순을 선택하면 복원한 이미지 중 가장 오래된 이미지가 왼쪽에 표시됩니다. 정렬 방식을 바꾸려면 원하는 순서를 선택한 뒤 **Restore Images** 버튼을 다시 누르세요.
 
-**Selected image(선택 이미지)**는 복원된 썸네일 띠를 왼쪽부터 세어 표시합니다. `521 / 1000`은 실제 복원한 1,000장 중 521번째 이미지를 뜻합니다.
+**Selected image(선택 이미지)**는 복원된 썸네일 띠를 왼쪽부터 세어 표시합니다. 아래 예시의 `64 / 5000`은 실제 복원한 5,000장 중 64번째 이미지를 뜻합니다.
 **✨** 실행 후 확대 결과가 선택한 썸네일의 같은 위치에 표시됩니다. 썸네일 띠와 **Selected image(선택 이미지)**는 갤러리 이동에 맞춰 갱신됩니다.
 
 복원한 이미지가 많을수록 **✨** 처리가 끝난 뒤 갤러리에 결과가 표시되기까지 더 오래 걸릴 수 있습니다. 정상적인 지연이니 갤러리가 갱신될 때까지 잠시 기다려 주세요.
+
+### 복원 진행률 읽기
+
+**Restore Gallery** 안의 진행률 막대에서 현재 단계를 확인할 수 있습니다. WebUI 대기열을 켜 두면 이미지를 읽는 동안 예상 총 시간과 남은 시간이 갱신됩니다. **99%**에서는 갤러리에 이미지를 반영하고 있습니다. **100%**가 되면 메인 미리보기와 처음 보이는 썸네일이 준비되고, 실제 복원 장수와 소요 시간이 표시됩니다.
+
+![이미지 읽기 25%에서 예상 총 시간과 남은 시간이 노란색으로 표시된 복원 진행률 화면](docs/images/restore-v2.01/restore-progress.webp)
 
 ## 5. 갤러리 복원 후 활용
 
@@ -185,6 +213,33 @@ txt2img 출력 갤러리는 이미지 열람 외에도 생성정보 확인, 이�
 갤러리에서 이미지를 선택하고 하단의 **Upscale selected image (✨)** 버튼을 클릭하면 최초 이미지 생성 단계를 반복하지 않고 선택한 이미지에 Hires. fix를 실행할 수 있습니다.
 
 다음은 해당 기능을 모르는 사용자를 위한 안내입니다. Restore의 필요성과 갤러리 복원 이후 기존 기능을 활용하는 방법을 설명합니다.
+
+### 이미지 선택부터 결과 확인까지
+
+1. **썸네일 띠에서 이미지를 고릅니다.** **Selected image**에서 선택한 위치를 확인하세요. 원하는 Hires. fix 옵션을 설정하고 갤러리 아래 빨간 원으로 표시된 **✨** 버튼을 누릅니다. 이 예시에서는 선택 사항인 ADetailer 확장도 사용했습니다.
+
+   ![복원한 5,000장 중 64번째 이미지가 선택되어 있고 갤러리 아래 ✨ 확대 버튼이 빨간 원으로 표시된 화면](docs/images/restore-v2.01/selected-image-and-upscale.webp)
+
+2. **미리보기 위 WebUI의 진행률을 확인합니다.** 이 예시에서 왼쪽 **Restore 100%**는 갤러리 복원이 끝났다는 뜻입니다. 미리보기 위 **74%**는 Hires. fix와 ADetailer 처리 진행률입니다. 얼굴 위의 파란 박스는 ADetailer가 검출한 영역입니다.
+
+   ![왼쪽 복원 진행률은 100%, 미리보기 위 WebUI 진행률은 74%이며 ADetailer가 얼굴을 검출한 화면](docs/images/restore-v2.01/adetailer-progress.webp)
+
+3. **같은 갤러리 위치에서 결과를 확인합니다.** WebUI 처리가 끝나고 갤러리가 갱신되면 이 예시에서는 **Selected image: 64 / 5000**이 그대로 표시됩니다.
+
+   ![후처리 결과가 갤러리에 표시되고 선택 위치가 5,000장 중 64번째로 유지된 화면](docs/images/restore-v2.01/upscale-complete.webp)
+
+<details>
+<summary>Hires. fix와 ADetailer 처리 화면 더 보기</summary>
+
+*WebUI 처리 진행률이 70%일 때의 미리보기입니다.*
+
+![Hires. fix가 활성화된 상태에서 WebUI 처리가 70% 진행된 화면](docs/images/restore-v2.01/upscale-in-progress.webp)
+
+*WebUI 처리가 91%일 때 나타난 얼굴 확대 미리보기입니다.*
+
+![WebUI 처리 91%에서 얼굴이 크게 표시된 실시간 미리보기](docs/images/restore-v2.01/adetailer-live-preview.webp)
+
+</details>
 
 ### 5.1. 기본 갤러리 기능
 

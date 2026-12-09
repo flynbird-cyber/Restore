@@ -12,7 +12,11 @@ Your **star** gives me the energy to build even better extensions.
 
 Restore up to **5,000 saved PNGs** to the txt2img gallery, track restore progress, and browse originals in newest-first or oldest-first order.
 
-[GitHub release](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [Installing Restore](#3-installation) · [Updating Restore](#updating-restore)
+[GitHub release](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [Installing Restore](#3-installation) · [Updating Restore](#updating-restore) · [First restore](#first-restore) · [Upscaling a restored image](#from-selection-to-result)
+
+![Restore Gallery after loading 5,000 images, with the original image in the main preview and the thumbnail strip below](docs/images/restore-v2.01/restored-gallery.webp)
+
+*In this Windows test, Restore loaded 5,000 saved PNGs in 21.3 seconds. The first image opened in the main preview and the gallery was ready to browse.*
 
 ## Release Notes
 
@@ -146,19 +150,34 @@ Restore loads saved PNG images and their embedded generation information directl
 ### Updating Restore
 
 1. Open **Extensions → Installed** and click **Check for updates**.
-2. If a Restore update is available, make sure its checkbox in the **Update** column is selected.
+2. If the Restore row shows **new commits**, make sure its checkbox in the **Update** column is selected.
 3. Click **Apply and restart UI** and follow the one-time startup steps below.
+
+![The Extensions tab with Check for updates and Apply and restart UI outlined in red, and the Restore row with new commits outlined in yellow](docs/images/restore-v2.01/check-for-update.webp)
 
 ### One-time startup after installation or update
 
 1. Wait for the terminal to print a new `Model loaded in …` message, then wait about five more seconds.
+
+   ![The WebUI terminal with Model loaded in 6.2s outlined in yellow near the bottom](docs/images/restore-v2.01/model-loaded.webp)
+
+   *The boxed line is near the bottom of the terminal. The 6.2 seconds shown is how long the model took to load in this test.*
+
 2. Close the WebUI browser tab and the terminal running WebUI. Start WebUI again.
 3. Wait for `Model loaded in …` in the new terminal, then wait about five more seconds. Open WebUI in the browser and refresh the page once.
 4. Open **txt2img**, check that **Restore Gallery** is available, and start working.
 
 Use these steps once after installation or an update. Start WebUI as usual on later launches. If model loading at startup is disabled, wait for `Startup time:` and then about five more seconds at each startup in this procedure.
 
+### Check the installed version
+
+In **txt2img**, expand **Restore Gallery → Restore on GitHub**. Look for **Current version 2.01** on the right.
+
+![The expanded Restore on GitHub section with Current version 2.01 outlined in yellow](docs/images/restore-v2.01/installed-version.webp)
+
 ## 4. Usage
+
+### First restore
 
 1. Open the **txt2img** tab.
 2. Expand **Restore Gallery**.
@@ -168,14 +187,23 @@ Use these steps once after installation or an update. Start WebUI as usual on la
    - Default: 1,000
    - Restore first selects up to N of the most recently modified PNG files. It skips files without embedded generation parameters, so the restored count can be lower than N.
 5. Click **Restore Images**.
+
+   ![The Restore Gallery panel with sort order and image count outlined in yellow, and Restore Images outlined in red](docs/images/restore-v2.01/restore-controls.webp)
+
 6. Select an image in the thumbnail strip and continue processing.
 
 For a user-friendly restore experience, the main preview opens the original behind the leftmost thumbnail. By default, this is the newest restored image, so you can pick up where you left off. With **Oldest first**, the oldest image in the restored set appears on the left instead. To change the sort order, select the order you want and click **Restore Images** again.
 
-**Selected image** counts from the left of the restored thumbnail strip. For example, `521 / 1000` means the 521st image out of 1,000 restored.
+**Selected image** counts from the left of the restored thumbnail strip. In the screenshots below, `64 / 5000` means the 64th image out of 5,000 restored.
 After using **✨**, the upscaled image replaces the selected thumbnail at the same position. The thumbnail strip and **Selected image** continue to follow gallery navigation.
 
 The more images you restore, the longer it may take for the **✨** result to appear in the gallery after processing finishes. This delay is normal. Please wait for the gallery to update.
+
+### Reading the restore progress bar
+
+The bar inside **Restore Gallery** shows the current stage. With the WebUI queue enabled, the estimated total and remaining times update as Restore reads the images. At **99%**, Restore is updating the gallery. At **100%**, the main preview and first visible thumbnails are ready, and the bar shows how many images were restored and how long it took.
+
+![The restore progress bar at 25 percent while reading images, with estimated total and remaining times outlined in yellow](docs/images/restore-v2.01/restore-progress.webp)
 
 ## 5. Using the restored gallery
 
@@ -184,6 +212,33 @@ The txt2img output gallery is used not only for viewing images but also for insp
 Select an image in the gallery and click **Upscale selected image (✨)** below the gallery to run Hires. fix on the selected image without repeating the initial image generation pass.
 
 The following guide is intended for users unfamiliar with these functions. It explains why Restore is useful and how existing functions can be used after restoring the gallery.
+
+### From selection to result
+
+1. **Select an image in the thumbnail strip.** Check its position under **Selected image**. Set the Hires. fix options you want to use, then click the **✨** button circled below the gallery. This example also uses the optional ADetailer extension.
+
+   ![Image 64 of 5,000 is selected, with the position outlined in yellow and the sparkle upscale button circled in red](docs/images/restore-v2.01/selected-image-and-upscale.webp)
+
+2. **Watch the WebUI progress above the preview.** In this example, Restore has already reached **100%** on the left. The **74%** above the preview belongs to the Hires. fix and ADetailer processing run. The blue face box shows the area detected by ADetailer.
+
+   ![The completed Restore progress at 100 percent and the separate WebUI processing bar at 74 percent, with the face detected by ADetailer](docs/images/restore-v2.01/adetailer-progress.webp)
+
+3. **Check the result in the same gallery position.** After WebUI finishes and the gallery updates, this example still shows **Selected image: 64 / 5000**.
+
+   ![The result is visible in the gallery and the yellow outline shows the same selected position, 64 of 5,000](docs/images/restore-v2.01/upscale-complete.webp)
+
+<details>
+<summary>More screenshots from the Hires. fix and ADetailer run</summary>
+
+*The WebUI preview while processing is at 70%.*
+
+![WebUI processing at 70 percent with Hires. fix enabled](docs/images/restore-v2.01/upscale-in-progress.webp)
+
+*A close-up in the live preview while processing is at 91%.*
+
+![The close-up face preview during WebUI processing at 91 percent](docs/images/restore-v2.01/adetailer-live-preview.webp)
+
+</details>
 
 ### 5.1. Basic gallery functions
 
