@@ -4,7 +4,7 @@
 
 **Stable Diffusion web UI** · **stable-diffusion-webui** · **Web UI** (AUTOMATIC1111, A1111, SD WebUI, Auto1111)용 확장 기능입니다.
 
-저장한 PNG와 내장 생성정보를 한 번에 최대 **5,000장**까지 txt2img 갤러리로 복원해 중단한 작업을 이어갈 수 있습니다.
+**txt2img Gallery Recovery for Stable Diffusion web UI (AUTOMATIC1111).** 저장한 PNG와 내장 생성정보를 한 번에 최대 **5,000장**까지 txt2img 갤러리로 복원해 중단한 작업을 이어갈 수 있습니다.
 
 [설치](#설치) · [업데이트](#restore-업데이트) · [첫 복원](#첫-복원) · [시연](#restore-201-시연) · [English](README.md)
 
@@ -227,7 +227,7 @@ Copyright © 2026 FOR_000
 
 ## 관련 프로젝트
 
-- [Visual Finisher for ComfyUI](https://github.com/flynbird-cyber/Visual-Finisher/blob/main/README_KO.md) — 저장 이미지 최대 20,000장 복원, 배치 생성과 선택 이미지 후처리.
+- [Visual Finisher](https://github.com/flynbird-cyber/Visual-Finisher/blob/main/README_KO.md) — **Output Gallery Recovery & Post-Processing for ComfyUI.** 저장 이미지 최대 20,000장 복원, 배치 생성과 선택 이미지 후처리. ComfyUI 전용입니다.
 - [기업·연구용 에디션](https://github.com/flynbird-cyber/Visual-Finisher/blob/main/README_KO.md#에디션) — 대규모 이미지 자료 검수를 위한 별도 설계 단계.
 
 **별**(Star)을 눌러 주시면 더 좋은 확장 기능을 개발하는 데 힘이 됩니다.

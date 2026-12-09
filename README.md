@@ -4,7 +4,7 @@
 
 An extension for **Stable Diffusion web UI** · **stable-diffusion-webui** · **Web UI** (AUTOMATIC1111, A1111, SD WebUI, Auto1111).
 
-Restore up to **5,000 saved PNGs** and their generation metadata to the txt2img gallery so you can pick up where you left off.
+**txt2img Gallery Recovery for Stable Diffusion web UI (AUTOMATIC1111).** Restore up to **5,000 saved PNGs** and their generation metadata to the txt2img gallery so you can pick up where you left off.
 
 [Install](#installation) · [Update](#updating-restore) · [First restore](#first-restore) · [Demo](#restore-201-walkthrough) · [한국어](README_KO.md)
 
@@ -227,7 +227,7 @@ Collaboration, consulting, and research inquiries are welcome.
 
 ## Related projects
 
-- [Visual Finisher for ComfyUI](https://github.com/flynbird-cyber/Visual-Finisher#readme) restores up to 20,000 saved images and supports batch generation and selected-image post-processing.
+- [Visual Finisher](https://github.com/flynbird-cyber/Visual-Finisher#readme) — **Output Gallery Recovery & Post-Processing for ComfyUI.** Restores up to 20,000 saved images and supports batch generation and selected-image post-processing. For ComfyUI only.
 - [Enterprise & Research Edition](https://github.com/flynbird-cyber/Visual-Finisher#editions) is a separate design-stage project for reviewing large image collections.
 
 Your **star** gives me the energy to build even better extensions.
