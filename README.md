@@ -22,6 +22,8 @@ Restore up to **5,000 saved PNGs** to the txt2img gallery, track restore progres
 
 This 47-second recording shows a 5,000-image restore and then demonstrates upscaling after a second restore of 20 images. Waiting time was trimmed.
 
+https://github.com/user-attachments/assets/b1d1c62f-8343-456a-a623-62b19208cf0b
+
 [Download the 47-second demo video (MP4, 1.8 MB)](https://raw.githubusercontent.com/flynbird-cyber/Restore/main/docs/media/restore-v2.01-demo.mp4)
 
 | Time | What to look for |
