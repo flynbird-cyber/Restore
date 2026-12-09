@@ -18,6 +18,20 @@ Restore up to **5,000 saved PNGs** to the txt2img gallery, track restore progres
 
 *In this Windows test, Restore loaded 5,000 saved PNGs in 21.3 seconds. The first image opened in the main preview and the gallery was ready to browse.*
 
+### Restore 2.01 walkthrough
+
+This 47-second recording shows a 5,000-image restore and then demonstrates upscaling after a second restore of 20 images. Waiting time was trimmed.
+
+[Download the 47-second demo video (MP4, 1.8 MB)](https://raw.githubusercontent.com/flynbird-cyber/Restore/main/docs/media/restore-v2.01-demo.mp4)
+
+| Time | What to look for |
+| --- | --- |
+| 0:00 | Click **Restore Images** with the count set to 5,000 and follow the restore progress to 100%. |
+| 0:17 | Restore 20 images for the next example. |
+| 0:24 | Check the selected thumbnail and its **Selected image** position, then click **✨** below the preview. |
+| 0:29 | Follow Hires. fix and ADetailer progress above the preview. |
+| 0:43 | Check that the upscaled image is still at **11 / 20**. |
+
 ## Release Notes
 
 <!-- Add new versions at the top using “version · YYYY-MM-DD”. Use Improved, Added, Changed, and Fixed in that order. Omit empty categories. -->
@@ -108,20 +122,6 @@ https://github.com/user-attachments/assets/5589fc06-82ba-49ed-aa74-67aaec8acc5b
 A txt2img gallery restoration extension for AUTOMATIC1111 Stable Diffusion WebUI.
 
 ## Demo
-
-### Restore 2.01 walkthrough
-
-This 47-second recording shows a 5,000-image restore and then demonstrates upscaling after a second restore of 20 images. Waiting time was trimmed.
-
-[Download the 47-second demo video (MP4, 1.8 MB)](https://raw.githubusercontent.com/flynbird-cyber/Restore/main/docs/media/restore-v2.01-demo.mp4)
-
-| Time | What to look for |
-| --- | --- |
-| 0:00 | Click **Restore Images** with the count set to 5,000 and follow the restore progress to 100%. |
-| 0:17 | Restore 20 images for the next example. |
-| 0:24 | Check the selected thumbnail and its **Selected image** position, then click **✨** below the preview. |
-| 0:29 | Follow Hires. fix and ADetailer progress above the preview. |
-| 0:43 | Check that the upscaled image is still at **11 / 20**. |
 
 ### Original 100-image demo
 
