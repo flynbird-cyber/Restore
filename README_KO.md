@@ -10,7 +10,7 @@
 
 저장된 PNG를 한 번에 **최대 5,000장**까지 txt2img 갤러리로 복원하고, 진행률을 확인하며 최신순 또는 오래된순으로 원본을 탐색할 수 있습니다.
 
-[GitHub 릴리스](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [설치 방법](#3-설치) · [업데이트 방법](#restore-업데이트) · [첫 복원](#첫-복원) · [복원 이미지 확대](#이미지-선택부터-결과-확인까지)
+[GitHub 릴리스](https://github.com/flynbird-cyber/Restore/releases/tag/v2.01) · [설치 방법](#3-설치) · [업데이트 방법](#restore-업데이트) · [첫 복원](#첫-복원) · [복원 이미지 확대](#이미지-선택부터-결과-확인까지) · [시연 영상](#restore-201-시연)
 
 ![저장 이미지 5,000장을 복원한 Restore Gallery에서 원본 미리보기와 아래쪽 썸네일 띠가 표시된 화면](docs/images/restore-v2.01/restored-gallery.webp)
 
@@ -109,6 +109,22 @@ https://github.com/user-attachments/assets/5589fc06-82ba-49ed-aa74-67aaec8acc5b
 AUTOMATIC1111 Stable Diffusion WebUI용 txt2img 갤러리 복원 확장 프로그램입니다.
 
 ## 시연 영상 (Demo)
+
+### Restore 2.01 시연
+
+47초 영상에서 PNG 5,000장을 복원하는 과정을 볼 수 있습니다. 이어서 20장을 다시 복원한 뒤 선택한 이미지를 ✨로 확대하고 같은 위치에서 결과를 확인합니다. 처리 대기 구간은 줄였습니다.
+
+[47초 시연 영상 내려받기 (MP4, 1.8 MB)](https://raw.githubusercontent.com/flynbird-cyber/Restore/main/docs/media/restore-v2.01-demo.mp4)
+
+| 시점 | 볼 부분 |
+| --- | --- |
+| 0:00 | 복원 장수가 5,000인 상태에서 **Restore Images**를 누른 뒤 진행률이 100%에 도달하는 과정을 봅니다. |
+| 0:17 | 확대 시연에 사용할 이미지 20장을 복원합니다. |
+| 0:24 | 선택한 썸네일과 **Selected image(선택 이미지)**에 표시된 위치를 확인한 뒤 미리보기 아래 **✨**를 누릅니다. |
+| 0:29 | 미리보기 위에서 Hires. fix와 ADetailer의 처리 진행률을 확인합니다. |
+| 0:43 | 확대 결과가 같은 위치인 **11 / 20**에 표시됩니다. |
+
+### 기존 100장 시연
 
 저장된 PNG 이미지 100장을 복원하고, 이미지를 선택하여 Hires. fix 및 ADetailer로 후속 작업을 진행합니다.
 
