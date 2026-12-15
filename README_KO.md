@@ -227,7 +227,7 @@ Copyright © 2026 FOR_000
 
 ## 관련 프로젝트
 
-- [Visual Finisher](https://github.com/flynbird-cyber/Visual-Finisher/blob/main/README_KO.md) — **Output Gallery Recovery & Post-Processing for ComfyUI.** 저장 이미지 최대 20,000장 복원, 배치 생성과 선택 이미지 후처리. ComfyUI 전용입니다.
+- [Visual Finisher](https://github.com/flynbird-cyber/Visual-Finisher/blob/main/README_KO.md) — **ComfyUI용 올인원 컨트롤 패널.** v3.21에서 이미지 생성, 저장 이미지 최대 20,000장 복원, 고른 이미지를 Hires fix와 ADetailer 슬롯 8개로 마무리하는 기능을 12개 언어로 제공합니다. ComfyUI 전용입니다.
 - [기업·연구용 에디션](https://github.com/flynbird-cyber/Visual-Finisher/blob/main/README_KO.md#에디션) — 대규모 이미지 자료 검수를 위한 별도 설계 단계.
 
 **별**(Star)을 눌러 주시면 더 좋은 확장 기능을 개발하는 데 힘이 됩니다.

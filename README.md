@@ -227,7 +227,7 @@ Collaboration, consulting, and research inquiries are welcome.
 
 ## Related projects
 
-- [Visual Finisher](https://github.com/flynbird-cyber/Visual-Finisher#readme) — **Output Gallery Recovery & Post-Processing for ComfyUI.** Restores up to 20,000 saved images and supports batch generation and selected-image post-processing. For ComfyUI only.
+- [Visual Finisher](https://github.com/flynbird-cyber/Visual-Finisher#readme) — **All-in-one control panel for ComfyUI.** v3.21 generates images, restores up to 20,000 saved images, and finishes a selected image with Hires fix and 8 ADetailer slots, in 12 languages. For ComfyUI only.
 - [Enterprise & Research Edition](https://github.com/flynbird-cyber/Visual-Finisher#editions) is a separate design-stage project for reviewing large image collections.
 
 Your **star** gives me the energy to build even better extensions.
